@@ -1319,13 +1319,15 @@ Aplikasi Pengolahan Citra Digital
 © Tim PixA (2025)
 
 Anggota Tim:
-1. [Nama Anggota 1]
-2. [Nama Anggota 2]
-3. [Nama Anggota 3]
+1. Azzahra Safli Fitri
+2. Ashyera Cherya Hutabalian 
+3. Nurul Azizah
 
 Mata Kuliah: Pengolahan Citra Digital
-Dosen Pengampu: [Nama Dosen]
-Universitas: [Nama Universitas]
+Dosen Pengampu: Nanda Dwi Putra, S.Kom., M.Kom
+Universitas: Universitas Riau
+Jurusan: Teknik Elektro
+Program Studi: S1 Teknik Informatika, Kelas B  
 
 Fitur:
 - Basic Operations (Arithmetic, Boolean, Geometric)
@@ -1339,11 +1341,11 @@ Fitur:
         messagebox.showinfo("Info Tim Developer - PixA", info_text)
 
     def open_github(self):
-        webbrowser.open("https://github.com")
+        webbrowser.open("https://github.com/zizazzh/UAS_PCD")
         messagebox.showinfo("Tutorial", "Opening Github tutorial...")
 
     def open_youtube(self):
-        webbrowser.open("https://youtube.com")
+        webbrowser.open("https://youtu.be/JyhgLOZ66rM")
         messagebox.showinfo("Tutorial", "Opening Youtube tutorial...")
 
 # ========== MAIN ==========
